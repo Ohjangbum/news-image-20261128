@@ -8,54 +8,81 @@
   html, body { width: 1024px; height: 1024px; }
   body { background: #f8f6ec; color: #161616;
          font-family: 'Liberation Serif', 'Noto Serif', 'DejaVu Serif', Georgia, serif; }
-  .sheet { width: 1024px; height: 1024px; padding: 18px 30px 12px; }
+  .sheet { width: 1024px; height: 1024px; padding: 16px 30px 10px; }
 
-  .nameplate { text-align: center; font-size: 64px; font-weight: 700;
-               letter-spacing: 9px; line-height: 1; }
+  .nameplate { text-align: center; font-size: 58px; font-weight: 700;
+               letter-spacing: 8px; line-height: 1; }
   .dateline { display: flex; justify-content: space-between;
               border-top: 3px solid #161616; border-bottom: 1px solid #161616;
-              margin-top: 8px; padding: 5px 2px; font-size: 13px; letter-spacing: 2px; }
+              margin-top: 8px; padding: 4px 2px; font-size: 13px; letter-spacing: 2px; }
   .dateline strong { font-size: 15px; letter-spacing: 1px; }
 
   .tag { color: #a81f18; font-weight: 700; font-size: 12px; letter-spacing: 2.5px; }
-  h1 { font-size: 34px; line-height: 1.08; margin-top: 6px; }
-  h2 { font-size: 20px; line-height: 1.15; margin-top: 3px; }
+  h1 { font-size: 30px; line-height: 1.08; margin-top: 6px; }
+  h2 { font-size: 19px; line-height: 1.15; margin-top: 3px; }
   p { font-size: 15px; line-height: 1.3; margin-top: 5px; color: #232323; }
 
-  .top { display: flex; gap: 22px; padding: 11px 0 9px;
+  .top { display: flex; gap: 22px; padding: 8px 0 7px;
          border-bottom: 1px solid #161616; }
   .top .words { flex: 1; }
-  .top .words p { font-size: 16px; }
+  .top .words p { font-size: 15px; }
   .top .art { width: 140px; flex-shrink: 0; align-self: center; }
 
-  .two { display: grid; grid-template-columns: 1fr 1fr; padding: 8px 0 7px;
+  .two { display: grid; grid-template-columns: 1fr 1fr; padding: 6px 0 5px;
          border-bottom: 1px solid #161616; }
   .two .cell { display: flex; gap: 11px; }
   .two .cell:first-child { padding-right: 14px; border-right: 1px solid #b6b3a6; }
   .two .cell:last-child { padding-left: 14px; }
   .two .pic { width: 48px; flex-shrink: 0; padding-top: 2px; }
-  .two p { font-size: 13.5px; }
+  .two p { font-size: 13px; }
 
   .four { display: grid; grid-template-columns: 1fr 1fr; }
-  .item { display: flex; gap: 11px; padding: 10px 0 8px;
+  .item { display: flex; gap: 11px; padding: 8px 0 6px;
           border-bottom: 1px solid #b6b3a6; }
   .item:nth-child(odd) { padding-right: 14px; border-right: 1px solid #b6b3a6; }
   .item:nth-child(even) { padding-left: 14px; }
   .item .pic { width: 50px; flex-shrink: 0; padding-top: 2px; }
-  .item p { font-size: 13.5px; }
+  .item p { font-size: 13px; }
 
   .regions { text-align: center; font-size: 12.5px; letter-spacing: 1.5px;
-             padding: 8px 0 7px; border-bottom: 2px solid #161616; color: #333; }
+             padding: 6px 0 5px; border-bottom: 2px solid #161616; color: #333; }
   .regions b { color: #a81f18; }
 
+  .mapband { display: flex; gap: 18px; padding: 6px 0;
+             border-bottom: 1px solid #161616; }
+  .map { width: 300px; flex-shrink: 0; }
+  .maptitle { font-size: 10.5px; letter-spacing: 2px; font-weight: 700;
+              color: #a81f18; margin-bottom: 3px; }
+  .mapinfo { flex: 1; }
+  .datecheck { font-size: 11.5px; letter-spacing: 0.5px; padding: 1px 0 4px;
+               border-bottom: 1px solid #b6b3a6; }
+  .datecheck b { color: #a81f18; }
+  .tltitle { font-size: 10.5px; letter-spacing: 2px; font-weight: 700;
+             color: #a81f18; padding-top: 4px; }
+  .tlbar { position: relative; height: 34px; margin-top: 2px; }
+  .tllabel { position: absolute; left: 55.2%; transform: translateX(-50%); top: 0;
+             font-size: 9.5px; color: #a81f18; font-weight: 700; letter-spacing: 0.5px;
+             white-space: nowrap; }
+  .tltrack { position: absolute; left: 0; right: 0; top: 16px; height: 2px;
+             background: #161616; }
+  .tltick { position: absolute; top: 13px; width: 1px; height: 8px; background: #161616;
+             transform: translateX(-50%); }
+  .tlmark { position: absolute; left: 55.2%; top: 13px; width: 8px; height: 8px;
+            border-radius: 50%; background: #a81f18; transform: translateX(-50%); }
+  .tlscale { position: absolute; left: 0; right: 0; top: 23px; display: flex;
+             justify-content: space-between; font-size: 8.5px; color: #555;
+             letter-spacing: 1px; }
+  .maplegend { font-size: 9.5px; letter-spacing: 0.5px; color: #333; padding-top: 3px; }
+  .maplegend b { color: #a81f18; }
+
   .briefhead { font-size: 13px; letter-spacing: 2.5px; font-weight: 700;
-               color: #a81f18; padding: 8px 0 5px; }
-  .brief { column-count: 2; column-gap: 26px; font-size: 12px; line-height: 1.26; }
-  .brief div { break-inside: avoid; padding-bottom: 1px; }
+               color: #a81f18; padding: 6px 0 4px; }
+  .brief { column-count: 2; column-gap: 22px; font-size: 11px; line-height: 1.2; }
+  .brief div { break-inside: avoid; padding-bottom: 0; }
   .brief b { color: #a81f18; letter-spacing: 0.5px; }
 
   .foot { text-align: center; font-size: 11.5px; letter-spacing: 2px; color: #555;
-          padding-top: 6px; border-top: 3px solid #161616; margin-top: 4px; }
+          padding-top: 4px; border-top: 3px solid #161616; margin-top: 3px; }
 </style>
 </head>
 <body>
@@ -194,6 +221,60 @@
   </section>
 
   <div class="regions"><b>EUROPE 8</b> &middot; NORTH AMERICA 5 &middot; LATIN AMERICA 4 &middot; MIDDLE EAST 5 &middot; AFRICA 2 &middot; SOUTH ASIA 3 &middot; SOUTHEAST ASIA 2 &middot; EAST ASIA 4 &middot; OCEANIA 2 &middot; <b>SPORT &amp; TECH 5</b></div>
+
+  <section class="mapband">
+    <div class="map">
+      <div class="maptitle">WORLD MAP &mdash; WHERE THE DAY HAPPENED</div>
+      <svg viewBox="0 0 300 64" width="300" height="64">
+        <g fill="#2b2b2b">
+          <polygon points="10,8.5 33,7 58,8 71,11 83,16 88,20 79,21 71,23 63,25 50,20 46,16 25,11 13,12" />
+          <polygon points="113,11 125,7 133,5 117,4 104,7" />
+          <polygon points="83,28 100,30 113,34 117,39 104,44 92,50 88,43 83,36" />
+          <polygon points="142,19 150,16 158,12 167,11 175,11 183,12 175,16 167,18 158,19 150,19 146,17" />
+          <polygon points="138,21 150,21 163,21 175,21 179,27 183,32 179,39 171,43 163,43 158,37 154,32 146,30 138,27" />
+          <polygon points="183,11 200,7 225,7 250,7 275,7 292,9 283,12 267,16 258,20 250,23 242,27 233,28 225,25 217,28 208,25 200,23 192,21 183,18" />
+          <polygon points="233,32 242,34 250,34 246,36 238,35" />
+          <polygon points="244,40 254,37 267,37 275,41 275,44 267,46 258,43 250,44 244,43" />
+          <polygon points="267,20 268,18 271,16 268,16" />
+          <polygon points="148,13 150,11 152,12" />
+        </g>
+        <g fill="#a81f18" stroke="#f8f6ec" stroke-width="0.8">
+          <circle cx="209" cy="20" r="3.2" />
+          <circle cx="250" cy="22" r="3.2" />
+          <circle cx="271" cy="45" r="3.2" />
+          <circle cx="154" cy="14" r="3.2" />
+          <circle cx="175" cy="14" r="3.2" />
+          <circle cx="230" cy="24" r="3.2" />
+          <circle cx="68" cy="18" r="3.2" />
+        </g>
+        <g fill="#ffffff" font-size="6" font-weight="700" text-anchor="middle" font-family="Georgia, serif">
+          <text x="209" y="22">1</text>
+          <text x="250" y="24">2</text>
+          <text x="271" y="47">3</text>
+          <text x="154" y="16">4</text>
+          <text x="175" y="16">5</text>
+          <text x="230" y="26">6</text>
+          <text x="68" y="20">7</text>
+        </g>
+      </svg>
+    </div>
+    <div class="mapinfo">
+      <div class="datecheck"><b>DATE CHECK:</b> 40/40 stories dated <b>Saturday 28 November 2026</b> &middot; no story from before 13 Nov 2026</div>
+      <div class="tltitle">UTC TIMELINE &mdash; 28 NOVEMBER 2026 &middot; ALL TIMES UTC</div>
+      <div class="tlbar">
+        <div class="tllabel">13:15 &mdash; Kamchatka M6.7</div>
+        <div class="tltrack"></div>
+        <span class="tltick" style="left:0%"></span>
+        <span class="tltick" style="left:25%"></span>
+        <span class="tltick" style="left:50%"></span>
+        <span class="tltick" style="left:75%"></span>
+        <span class="tltick" style="left:100%"></span>
+        <span class="tlmark"></span>
+        <div class="tlscale"><span>00 UTC</span><span>06</span><span>12</span><span>18</span><span>24 UTC</span></div>
+      </div>
+      <div class="maplegend">MAP: <b>1</b> KUNAR &middot; <b>2</b> TAIPEI &middot; <b>3</b> VICTORIA &middot; <b>4</b> BRUSSELS &middot; <b>5</b> KYIV &middot; <b>6</b> MOE BYE &middot; <b>7</b> USA</div>
+    </div>
+  </section>
 
   <div class="briefhead">AROUND THE WORLD IN BRIEF &mdash; SATURDAY 28 NOVEMBER 2026</div>
   <section class="brief">
