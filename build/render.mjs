@@ -1,5 +1,5 @@
 // Screenshot build/page.html into entry.png at 1024x1024 with Playwright.
-// Run from ~/workspace/makefun/news-image-20261127/entry, with node_modules
+// Run from ~/workspace/makefun/micro-29nov-winnertest/entry, with node_modules
 // symlinked to the shot tool's copy:
 //   ln -s ~/workspace/makefun/token-radar/shot-tool/node_modules node_modules
 //   node build/render.mjs
